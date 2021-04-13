@@ -9,14 +9,13 @@
 | [PoolStringArray](https://docs.godotengine.org/en/stable/classes/class_poolstringarray.html) | [detection_groups](overlapdetector2d#detection_groups) | `[]` |  
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) | [continuous_detection](overlapdetector2d#continuous_detection) | `False` |  
 | [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) | [current_overlap](overlapdetector2d#current_overlap) | `Null` |  
-| [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) | [last_position](overlapdetector2d#last_position) | `Null` |  
-| [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) | [exceptions](overlapdetector2d#exceptions) | `Null` |  
   
 ## Methods 
   
 | return type | method signature |  
 | ----------- | ---------------- |  
 | [null](https://docs.godotengine.org/en/stable/classes/class_null.html) | **[add_exception](overlapdetector2d#add_exception)**([Object](https://docs.godotengine.org/en/stable/classes/class_object.html) exception) |  
+| [null](https://docs.godotengine.org/en/stable/classes/class_null.html) | **[reset_exceptions](overlapdetector2d#reset_exceptions)**() |  
 | [null](https://docs.godotengine.org/en/stable/classes/class_null.html) | **[force_overlap_update](overlapdetector2d#force_overlap_update)**() |  
 | [Object](https://docs.godotengine.org/en/stable/classes/class_object.html) | **[get_overlap](overlapdetector2d#get_overlap)**() |  
   
@@ -52,24 +51,18 @@
  The most recent overlapping object
   
 ---------
-### last_position 
-- _[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html)_ **last_position**  
-  
- Position of point last frame
-  
----------
-### exceptions 
-- _[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)_ **exceptions**  
-  
- Objects that will be ignored
-  
----------
 ## Method Descriptions  
   
 ### add_exception 
 - _void_ **add_exception**([Object](https://docs.godotengine.org/en/stable/classes/class_object.html) exception) 
   
  Adds an exception that will no longer be detected.
+  
+---------
+### reset_exceptions 
+- _void_ **reset_exceptions**() 
+  
+ Removes all exceptions.
   
 ---------
 ### force_overlap_update 
