@@ -1,6 +1,6 @@
 **Inherits:** _[Area2D](https://docs.godotengine.org/en/stable/classes/class_area2d.html) > [CollisionObject2D](https://docs.godotengine.org/en/stable/classes/class_collisionobject2d.html) > [Node2D](https://docs.godotengine.org/en/stable/classes/class_node2d.html) > [CanvasItem](https://docs.godotengine.org/en/stable/classes/class_canvasitem.html) > [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
 ## Description  
- Allows the user to move the parent object by dragging it with the mouse.
+ Allows the user to move the parent object by dragging with the mouse.
   
 ## Properties 
   
